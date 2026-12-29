@@ -3,3 +3,5 @@
 
 void pick_max();
 void count_palindrome_partitions_min_cuts();
+void compute_schroder_number();
+void sum_alternating_harmonic();

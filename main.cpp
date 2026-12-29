@@ -8,6 +8,8 @@ extern "C" void serene_orbit();
 int main() {
     pick_max();
     count_palindrome_partitions_min_cuts();
+    compute_schroder_number();
+    sum_alternating_harmonic();
     serene_haven();
     radiant_orbit();
     serene_orbit();
