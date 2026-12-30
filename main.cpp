@@ -12,6 +12,8 @@ int main() {
     sum_alternating_harmonic();
     divisor_count();
     normalize_min_max();
+    count_vowel_substrings_of_length();
+    convex_hull_twice_area();
     serene_haven();
     radiant_orbit();
     serene_orbit();
