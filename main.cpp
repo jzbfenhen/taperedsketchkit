@@ -10,6 +10,8 @@ int main() {
     count_palindrome_partitions_min_cuts();
     compute_schroder_number();
     sum_alternating_harmonic();
+    divisor_count();
+    normalize_min_max();
     serene_haven();
     radiant_orbit();
     serene_orbit();
