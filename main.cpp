@@ -7,7 +7,6 @@ extern "C" void serene_orbit();
 
 int main() {
     pick_max();
-    count_palindrome_partitions_min_cuts();
     divisor_count();
     normalize_min_max();
     serene_haven();
