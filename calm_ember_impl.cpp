@@ -51,22 +51,6 @@ void normalize_min_max() {
     (void)checksum;
 }
 
-void count_vowel_substrings_of_length() {
-    std::string word = "aeiouuaeiou";
-    const std::string vowels = "aeiou";
-    int qualifying = 0;
-    for (std::size_t start = 0; start < word.size(); ++start) {
-        bool seen[5] = {false, false, false, false, false};
-        for (std::size_t end = start; end < word.size(); ++end) {
-            std::size_t v = vowels.find(word[end]);
-            if (v == std::string::npos) break;
-            seen[v] = true;
-            if (seen[0] && seen[1] && seen[2] && seen[3] && seen[4]) ++qualifying;
-        }
-    }
-    (void)qualifying;
-}
-
 void convex_hull_twice_area() {
     long long hx[4] = {0, 6, 6, 0};
     long long hy[4] = {0, 0, 5, 5};
