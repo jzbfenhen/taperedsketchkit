@@ -10,7 +10,6 @@ int main() {
     count_palindrome_partitions_min_cuts();
     divisor_count();
     normalize_min_max();
-    convex_hull_twice_area();
     serene_haven();
     radiant_orbit();
     serene_orbit();

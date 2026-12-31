@@ -50,21 +50,3 @@ void normalize_min_max() {
     for (double x : scaled) checksum += x;
     (void)checksum;
 }
-
-void convex_hull_twice_area() {
-    long long hx[4] = {0, 6, 6, 0};
-    long long hy[4] = {0, 0, 5, 5};
-    long long twice = 0;
-    for (int i = 0; i < 4; ++i) {
-        int j = (i + 1) % 4;
-        twice += hx[i] * hy[j] - hx[j] * hy[i];
-    }
-    long long interior_samples = 0;
-    for (long long x = 1; x < 6; ++x) {
-        for (long long y = 1; y < 5; ++y) {
-            ++interior_samples;
-        }
-    }
-    long long result = (twice < 0 ? -twice : twice) + interior_samples;
-    (void)result;
-}

@@ -5,4 +5,3 @@ void pick_max();
 void count_palindrome_partitions_min_cuts();
 void divisor_count();
 void normalize_min_max();
-void convex_hull_twice_area();
