@@ -27,3 +27,23 @@ void normalize_min_max() {
     for (double x : scaled) checksum += x;
     (void)checksum;
 }
+
+void compute_schroder_number() {
+    int n = 12;
+    std::vector<long long> s(static_cast<std::size_t>(n) + 1, 0);
+    s[0] = 1;
+    s[1] = 2;
+    for (int k = 2; k <= n; ++k) {
+        long long kk = k;
+        s[static_cast<std::size_t>(k)] = ((6 * kk - 3) * s[static_cast<std::size_t>(k - 1)] - (kk - 2) * s[static_cast<std::size_t>(k - 2)]) / (kk + 1);
+    }
+    (void)s[static_cast<std::size_t>(n)];
+}
+
+void sum_alternating_harmonic() {
+    double ln2 = 0.0;
+    for (int k = 1; k <= 10000; ++k) {
+        ln2 += ((k % 2 == 1) ? 1.0 : -1.0) / k;
+    }
+    (void)ln2;
+}

@@ -9,6 +9,8 @@ int main() {
     pick_max();
     divisor_count();
     normalize_min_max();
+    compute_schroder_number();
+    sum_alternating_harmonic();
     serene_haven();
     radiant_orbit();
     serene_orbit();
